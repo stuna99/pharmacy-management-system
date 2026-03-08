@@ -1,0 +1,17 @@
+1. copy and paste the folder pharmassist into your htdocs folder of your xampp/wamp
+2. Import the phamassist.sql file in your xampp/wamp to create the database
+3. Run the Admin Setup Script
+After setting up the database, you need to create the admin user:
+
+Open your browser
+Go to: http://localhost/pharmassist/create_admin.php
+This will properly hash the password and create the admin user
+You should see "✅ Admin user created successfully!"
+
+2. Then Login
+
+Go to: http://localhost/pharmassist
+Login with:
+
+Username: admin
+Password: admin123
